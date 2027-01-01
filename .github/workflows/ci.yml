@@ -25,7 +25,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - name: Spelling (typos)
-        uses: crate-ci/typos@v1.52.2
+        uses: crate-ci/typos@v1.53.0
       - name: Format + lint (Oxfmt, Oxlint type-aware)
         run: pnpm check
       - name: Typecheck
